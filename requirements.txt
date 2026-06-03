@@ -1,0 +1,28 @@
+# ============================================================
+# requirements.txt
+# PPE Detection System - VSCode Environment
+# ============================================================
+
+# Core ML
+ultralytics>=8.0.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Computer Vision
+opencv-python>=4.8.0
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# Streamlit UI
+streamlit>=1.28.0
+
+# Augmentation (for training)
+albumentations>=1.3.0
+
+# Tracking (optional but improves tracking)
+filterpy>=1.4.5
+scipy>=1.10.0
+
+# Utilities
+PyYAML>=6.0
+matplotlib>=3.7.0
